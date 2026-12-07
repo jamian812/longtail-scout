@@ -1,0 +1,19 @@
+# Secrets — never commit a real key
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Agent output
+out/
+
+# OS / editor
+.DS_Store
+*.swp
