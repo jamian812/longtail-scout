@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-07T16:23:51+00:00",
+  "mode": "check",
+  "identifier": "bonk",
+  "kind": "coingecko_id",
+  "name": "Bonk",
+  "symbol": "BONK",
+  "price_usd": 1.94e-06,
+  "market_cap_usd": 171107350,
+  "volume_24h_usd": 23228611,
+  "change_24h_pct": 1.96527,
+  "change_7d_pct": -6.30515,
+  "ath_change_pct": -96.66176,
+  "solana_contract": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "sources": [
+    "https://api.coingecko.com/api/v3/coins/bonk"
+  ],
+  "attribution": "Data from CoinGecko API"
+}

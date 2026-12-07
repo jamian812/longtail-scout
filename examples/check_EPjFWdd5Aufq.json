@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-07T16:23:49+00:00",
+  "mode": "check",
+  "identifier": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "kind": "solana_mint",
+  "name": "USD Coin",
+  "symbol": "USDC",
+  "price_usd": 1.0001205339,
+  "fdv_usd": 8688921765.43945,
+  "volume_24h_usd": 604456316.492686,
+  "total_liquidity_usd": 303227270.85428935,
+  "coingecko_coin_id": "usd-coin",
+  "onchain": {
+    "exists": true,
+    "is_mint": true,
+    "decimals": 6,
+    "supply_raw": "8616104493910508",
+    "mint_authority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+    "freeze_authority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+    "owner_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "slot": 478653181
+  },
+  "authority_flags": [
+    "mint authority still live \u2014 supply can be inflated",
+    "freeze authority still live \u2014 holder accounts can be frozen"
+  ],
+  "authority_notes": [
+    "authority flags disclosed above; not auto-rejected because liquidity is deep and the best pool scores >= 65"
+  ],
+  "best_pool": {
+    "pool": "MONERO / USDC",
+    "pool_address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+    "base_mint": "HmQttuEy8HNbhtyf6dGNHSMN43hdwsEQUMgGwGcBx9Mm",
+    "score": 97,
+    "flags": [],
+    "metrics": {
+      "liquidity_usd": 5892254772.2175,
+      "volume_24h_usd": 767743.783367439,
+      "buys_24h": 142,
+      "sells_24h": 141,
+      "unique_buyers_24h": 5,
+      "unique_sellers_24h": 4,
+      "fdv_usd": 8688921765.43945,
+      "price_change_24h_pct": -0.16,
+      "pool_age_hours": 58.59
+    },
+    "verdict": "WATCHLIST",
+    "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy"
+  },
+  "verdict": "WATCHLIST",
+  "sources": [
+    "https://api.geckoterminal.com/api/v2/networks/solana/tokens/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "solana mainnet RPC getAccountInfo (jsonParsed)"
+  ],
+  "attribution": "Data from CoinGecko API (GeckoTerminal) + Solana mainnet RPC"
+}

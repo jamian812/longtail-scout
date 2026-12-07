@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-12-07T16:23:39+00:00",
+  "mode": "scout",
+  "pools_screened": 33,
+  "survivors": [
+    {
+      "pool": "BCAT / ZEC",
+      "pool_address": "GhEr5YqRiiZNtVnNPWSdr1DY3CrcqmkFTrivFNHwA3bT",
+      "base_mint": "zQKqejZ4iwwE4eJ4km32s8S6CgHRxbk8M4vMWmipump",
+      "score": 56,
+      "flags": [
+        "thin liquidity ($2,585)"
+      ],
+      "metrics": {
+        "liquidity_usd": 2585.0324,
+        "volume_24h_usd": 1573.205642277,
+        "buys_24h": 11,
+        "sells_24h": 15,
+        "unique_buyers_24h": 10,
+        "unique_sellers_24h": 11,
+        "fdv_usd": 3094.049037,
+        "price_change_24h_pct": -4.49,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "SPECULATIVE",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GhEr5YqRiiZNtVnNPWSdr1DY3CrcqmkFTrivFNHwA3bT",
+      "onchain": {
+        "mint_authority_live": false,
+        "freeze_authority_live": false,
+        "decimals": 6,
+        "notes": [
+          "mint authority renounced (fixed supply)",
+          "freeze authority renounced"
+        ],
+        "source": "solana mainnet RPC getAccountInfo (jsonParsed)"
+      }
+    }
+  ],
+  "rejected_count": 32,
+  "top_scored": [
+    {
+      "pool": "BCAT / ZEC",
+      "pool_address": "GhEr5YqRiiZNtVnNPWSdr1DY3CrcqmkFTrivFNHwA3bT",
+      "base_mint": "zQKqejZ4iwwE4eJ4km32s8S6CgHRxbk8M4vMWmipump",
+      "score": 56,
+      "flags": [
+        "thin liquidity ($2,585)"
+      ],
+      "metrics": {
+        "liquidity_usd": 2585.0324,
+        "volume_24h_usd": 1573.205642277,
+        "buys_24h": 11,
+        "sells_24h": 15,
+        "unique_buyers_24h": 10,
+        "unique_sellers_24h": 11,
+        "fdv_usd": 3094.049037,
+        "price_change_24h_pct": -4.49,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "SPECULATIVE",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GhEr5YqRiiZNtVnNPWSdr1DY3CrcqmkFTrivFNHwA3bT",
+      "onchain": {
+        "mint_authority_live": false,
+        "freeze_authority_live": false,
+        "decimals": 6,
+        "notes": [
+          "mint authority renounced (fixed supply)",
+          "freeze authority renounced"
+        ],
+        "source": "solana mainnet RPC getAccountInfo (jsonParsed)"
+      }
+    },
+    {
+      "pool": "Durrry / SOL",
+      "pool_address": "2ypUioB7FNFaTB79dYvUXG4JfHjN9s4HFdWFsVDheC5N",
+      "base_mint": "5xb3xHVBiBvB2EoaXRjVX42556W49mAsLupesmPfwGP",
+      "score": 51,
+      "flags": [
+        "critically thin liquidity ($1,494)"
+      ],
+      "metrics": {
+        "liquidity_usd": 1493.5978,
+        "volume_24h_usd": 4980.4980510224,
+        "buys_24h": 58,
+        "sells_24h": 63,
+        "unique_buyers_24h": 46,
+        "unique_sellers_24h": 43,
+        "fdv_usd": 1887.604827,
+        "price_change_24h_pct": -43.443,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2ypUioB7FNFaTB79dYvUXG4JfHjN9s4HFdWFsVDheC5N",
+      "onchain": {
+        "mint_authority_live": false,
+        "freeze_authority_live": false,
+        "decimals": 6,
+        "notes": [
+          "mint authority renounced (fixed supply)",
+          "freeze authority renounced"
+        ],
+        "source": "solana mainnet RPC getAccountInfo (jsonParsed)"
+      }
+    },
+    {
+      "pool": "DICE / SOL",
+      "pool_address": "Hft89bQH6aqmZ3XXtajrzjcdS1mDwh8bgmeT1ybcSGyz",
+      "base_mint": "9rRP1Q9FpBUivx5cjo29jHmpNfPRV8AoninueVASpump",
+      "score": 49,
+      "flags": [
+        "critically thin liquidity ($1,591)",
+        "almost no 24h volume ($175)"
+      ],
+      "metrics": {
+        "liquidity_usd": 1590.5972,
+        "volume_24h_usd": 175.0104770993,
+        "buys_24h": 24,
+        "sells_24h": 17,
+        "unique_buyers_24h": 4,
+        "unique_sellers_24h": 4,
+        "fdv_usd": 3674.889486,
+        "price_change_24h_pct": 7.185,
+        "pool_age_hours": 0.04
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Hft89bQH6aqmZ3XXtajrzjcdS1mDwh8bgmeT1ybcSGyz",
+      "onchain": {
+        "mint_authority_live": false,
+        "freeze_authority_live": false,
+        "decimals": 6,
+        "notes": [
+          "mint authority renounced (fixed supply)",
+          "freeze authority renounced"
+        ],
+        "source": "solana mainnet RPC getAccountInfo (jsonParsed)"
+      }
+    },
+    {
+      "pool": "WEIRDCAT / SOL",
+      "pool_address": "BkWbnhkf5krZyrvHiBnnHHJyY9mqhCbxko5GZkudUvcL",
+      "base_mint": "4smeFhuBaCyMfNvuFG16hSXb9ZbGMJg3iPbm9tkspump",
+      "score": 49,
+      "flags": [
+        "critically thin liquidity ($1,182)",
+        "almost no 24h volume ($126)"
+      ],
+      "metrics": {
+        "liquidity_usd": 1182.2683,
+        "volume_24h_usd": 126.2732222987,
+        "buys_24h": 22,
+        "sells_24h": 16,
+        "unique_buyers_24h": 4,
+        "unique_sellers_24h": 3,
+        "fdv_usd": 2985.61102,
+        "price_change_24h_pct": -12.897,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/BkWbnhkf5krZyrvHiBnnHHJyY9mqhCbxko5GZkudUvcL"
+    },
+    {
+      "pool": "$smke / SOL",
+      "pool_address": "FrBahVxXEtFY4Y8wCkEfkZdbd8vVo3fXVQAJKyCbBGUJ",
+      "base_mint": "5akbnxsTMWhmLtmr5KMqYwF4o5JGyNPaLWZRbhLppump",
+      "score": 49,
+      "flags": [
+        "critically thin liquidity ($1,208)",
+        "almost no 24h volume ($152)"
+      ],
+      "metrics": {
+        "liquidity_usd": 1207.6063,
+        "volume_24h_usd": 151.9336083106,
+        "buys_24h": 26,
+        "sells_24h": 17,
+        "unique_buyers_24h": 3,
+        "unique_sellers_24h": 3,
+        "fdv_usd": 2751.137248,
+        "price_change_24h_pct": -19.771,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/FrBahVxXEtFY4Y8wCkEfkZdbd8vVo3fXVQAJKyCbBGUJ"
+    },
+    {
+      "pool": "KIMIKO / SOL",
+      "pool_address": "5vi8uKgcWiHsKsQjRoVfhTweeVWKJXSN7nT5JsWrHMT",
+      "base_mint": "ALk6wjjETFz3hjGQohcUyhpo7xwmLjHchD1k49RQFuT6",
+      "score": 48,
+      "flags": [
+        "critically thin liquidity ($115)",
+        "almost no 24h volume ($285)"
+      ],
+      "metrics": {
+        "liquidity_usd": 115.4423,
+        "volume_24h_usd": 285.2384570765,
+        "buys_24h": 74,
+        "sells_24h": 68,
+        "unique_buyers_24h": 19,
+        "unique_sellers_24h": 17,
+        "fdv_usd": 199.55526986,
+        "price_change_24h_pct": -94.151,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5vi8uKgcWiHsKsQjRoVfhTweeVWKJXSN7nT5JsWrHMT"
+    },
+    {
+      "pool": "$SLJK / SOL",
+      "pool_address": "8ma9KUF7VxQzrKDpHM6ZFmxyUSaB5VGxpwH8fRFuqXLp",
+      "base_mint": "4C7vRGDF1xFnxesvAAmhWzuC3epzk7VFXNzHWqgppump",
+      "score": 45,
+      "flags": [
+        "critically thin liquidity ($691)",
+        "almost no 24h volume ($6)",
+        "only 2 trades in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 690.631594965398,
+        "volume_24h_usd": 6.2650269432,
+        "buys_24h": 1,
+        "sells_24h": 1,
+        "unique_buyers_24h": 1,
+        "unique_sellers_24h": 1,
+        "fdv_usd": 2796.716132,
+        "price_change_24h_pct": -17.904,
+        "pool_age_hours": 0.03
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8ma9KUF7VxQzrKDpHM6ZFmxyUSaB5VGxpwH8fRFuqXLp"
+    },
+    {
+      "pool": "kimiko / SOL",
+      "pool_address": "CRALQUnuZvsEH3Xc4d19gxoEnoRws28mBb5YXkktZbXE",
+      "base_mint": "H5ULSNeLfuu9t8984xqFmewNSbpqDa54uqMWMAA4yFNV",
+      "score": 45,
+      "flags": [
+        "critically thin liquidity ($1,561)",
+        "almost no 24h volume ($222)",
+        "only 3 trades in 24h"
+      ],
+      "metrics": {
+        "liquidity_usd": 1561.15028820218,
+        "volume_24h_usd": 221.9473599351,
+        "buys_24h": 2,
+        "sells_24h": 1,
+        "unique_buyers_24h": 2,
+        "unique_sellers_24h": 1,
+        "fdv_usd": 1982.662716,
+        "price_change_24h_pct": 9.383,
+        "pool_age_hours": 0.04
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/CRALQUnuZvsEH3Xc4d19gxoEnoRws28mBb5YXkktZbXE"
+    },
+    {
+      "pool": "HUSS / SOL",
+      "pool_address": "147LUA1uVcYir4SzZiBpREZnRnE7wjLYu85wYWyZbwNG",
+      "base_mint": "Ay8LBxKneHqrjFFWmZBxbyCqS8UsDTAPVbFotPc5pump",
+      "score": 45,
+      "flags": [
+        "critically thin liquidity ($791)",
+        "almost no 24h volume ($83)"
+      ],
+      "metrics": {
+        "liquidity_usd": 790.8486,
+        "volume_24h_usd": 82.9035315712,
+        "buys_24h": 17,
+        "sells_24h": 19,
+        "unique_buyers_24h": 5,
+        "unique_sellers_24h": 4,
+        "fdv_usd": 838.780246,
+        "price_change_24h_pct": -75.422,
+        "pool_age_hours": 0.04
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/147LUA1uVcYir4SzZiBpREZnRnE7wjLYu85wYWyZbwNG"
+    },
+    {
+      "pool": "Truth / SOL",
+      "pool_address": "ARwUQqP8PdtHDTm2CJBq8f9yPY5NrWzAHgV4cT94HP2M",
+      "base_mint": "B7xFMND2NUQgvGiu3SBxSMHVJhV7v7AU8pKBQXj8pump",
+      "score": 45,
+      "flags": [
+        "critically thin liquidity ($783)",
+        "almost no 24h volume ($108)"
+      ],
+      "metrics": {
+        "liquidity_usd": 783.3478,
+        "volume_24h_usd": 107.8879805826,
+        "buys_24h": 24,
+        "sells_24h": 24,
+        "unique_buyers_24h": 4,
+        "unique_sellers_24h": 3,
+        "fdv_usd": 1305.7660454,
+        "price_change_24h_pct": -61.69,
+        "pool_age_hours": 0.04
+      },
+      "verdict": "AVOID",
+      "source": "https://api.geckoterminal.com/api/v2/networks/solana/pools/ARwUQqP8PdtHDTm2CJBq8f9yPY5NrWzAHgV4cT94HP2M"
+    }
+  ],
+  "attribution": "Data from CoinGecko API (GeckoTerminal onchain endpoints) + Solana mainnet RPC"
+}

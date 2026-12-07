@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-12-07T16:24:08+00:00",
+  "mode": "movers",
+  "universe": 167,
+  "gainers": [
+    {
+      "id": "bless-2",
+      "symbol": "BLESS",
+      "name": "Bless",
+      "price_usd": 0.01877312,
+      "market_cap_usd": 34680922.0,
+      "volume_24h_usd": 13399727,
+      "change_24h_pct": 28.26596,
+      "source": "https://api.coingecko.com/api/v3/coins/bless-2"
+    },
+    {
+      "id": "ai-rig-complex",
+      "symbol": "ARC",
+      "name": "AI Rig Complex",
+      "price_usd": 0.03118033,
+      "market_cap_usd": 31155553.0,
+      "volume_24h_usd": 2733257,
+      "change_24h_pct": 20.49033,
+      "source": "https://api.coingecko.com/api/v3/coins/ai-rig-complex"
+    },
+    {
+      "id": "fight-2",
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "price_usd": 0.02248265,
+      "market_cap_usd": 46102447.0,
+      "volume_24h_usd": 29176168,
+      "change_24h_pct": 14.32298,
+      "source": "https://api.coingecko.com/api/v3/coins/fight-2"
+    },
+    {
+      "id": "nosana",
+      "symbol": "NOS",
+      "name": "Nosana",
+      "price_usd": 0.290972,
+      "market_cap_usd": 29097077.0,
+      "volume_24h_usd": 435614,
+      "change_24h_pct": 9.16814,
+      "source": "https://api.coingecko.com/api/v3/coins/nosana"
+    },
+    {
+      "id": "rif-token",
+      "symbol": "RIF",
+      "name": "Rootstock Infrastructure Framework",
+      "price_usd": 0.03250245,
+      "market_cap_usd": 32499644.0,
+      "volume_24h_usd": 7263596,
+      "change_24h_pct": 6.62231,
+      "source": "https://api.coingecko.com/api/v3/coins/rif-token"
+    },
+    {
+      "id": "credible-finance",
+      "symbol": "CRED",
+      "name": "Credible Finance",
+      "price_usd": 0.70446,
+      "market_cap_usd": 15965412.0,
+      "volume_24h_usd": 56107,
+      "change_24h_pct": 6.57557,
+      "source": "https://api.coingecko.com/api/v3/coins/credible-finance"
+    },
+    {
+      "id": "aethir",
+      "symbol": "ATH",
+      "name": "Aethir",
+      "price_usd": 0.00293797,
+      "market_cap_usd": 59138558.0,
+      "volume_24h_usd": 6167545,
+      "change_24h_pct": 5.91723,
+      "source": "https://api.coingecko.com/api/v3/coins/aethir"
+    },
+    {
+      "id": "meteora",
+      "symbol": "MET",
+      "name": "Meteora",
+      "price_usd": 0.164663,
+      "market_cap_usd": 94229149.0,
+      "volume_24h_usd": 11285451,
+      "change_24h_pct": 5.88102,
+      "source": "https://api.coingecko.com/api/v3/coins/meteora"
+    },
+    {
+      "id": "strategy-pp-variable-xstock",
+      "symbol": "STRCX",
+      "name": "Strategy PP Variable xStock",
+      "price_usd": 92.79,
+      "market_cap_usd": 98980861.0,
+      "volume_24h_usd": 227697,
+      "change_24h_pct": 5.63817,
+      "source": "https://api.coingecko.com/api/v3/coins/strategy-pp-variable-xstock"
+    },
+    {
+      "id": "seeker",
+      "symbol": "SKR",
+      "name": "Seeker",
+      "price_usd": 0.00869713,
+      "market_cap_usd": 64995318.0,
+      "volume_24h_usd": 1778750,
+      "change_24h_pct": 5.37189,
+      "source": "https://api.coingecko.com/api/v3/coins/seeker"
+    }
+  ],
+  "losers": [
+    {
+      "id": "jelly-my-jelly",
+      "symbol": "JELLYJELLY",
+      "name": "Jelly-My-Jelly",
+      "price_usd": 0.03997126,
+      "market_cap_usd": 39990086.0,
+      "volume_24h_usd": 5138672,
+      "change_24h_pct": -12.45593,
+      "source": "https://api.coingecko.com/api/v3/coins/jelly-my-jelly"
+    },
+    {
+      "id": "ore",
+      "symbol": "ORE",
+      "name": "ORE",
+      "price_usd": 71.14,
+      "market_cap_usd": 37513655.0,
+      "volume_24h_usd": 636329,
+      "change_24h_pct": -12.22079,
+      "source": "https://api.coingecko.com/api/v3/coins/ore"
+    },
+    {
+      "id": "tesla-xstock",
+      "symbol": "TSLAX",
+      "name": "Tesla xStock",
+      "price_usd": 366.81,
+      "market_cap_usd": 59406606.0,
+      "volume_24h_usd": 16315293,
+      "change_24h_pct": -11.71089,
+      "source": "https://api.coingecko.com/api/v3/coins/tesla-xstock"
+    },
+    {
+      "id": "tesla-ondo-tokenized-stock",
+      "symbol": "TSLAON",
+      "name": "Tesla (Ondo Tokenized Stock)",
+      "price_usd": 367.59,
+      "market_cap_usd": 21649265.0,
+      "volume_24h_usd": 10047421,
+      "change_24h_pct": -11.38118,
+      "source": "https://api.coingecko.com/api/v3/coins/tesla-ondo-tokenized-stock"
+    },
+    {
+      "id": "unitas",
+      "symbol": "UP",
+      "name": "Unitas",
+      "price_usd": 0.163773,
+      "market_cap_usd": 47232496.0,
+      "volume_24h_usd": 9203400,
+      "change_24h_pct": -9.53969,
+      "source": "https://api.coingecko.com/api/v3/coins/unitas"
+    },
+    {
+      "id": "omnibridge-bridged-zcash-solana",
+      "symbol": "ZEC",
+      "name": "OmniBridge Bridged Zcash (Solana)",
+      "price_usd": 766.25,
+      "market_cap_usd": 79907460.0,
+      "volume_24h_usd": 30156269,
+      "change_24h_pct": -8.96067,
+      "source": "https://api.coingecko.com/api/v3/coins/omnibridge-bridged-zcash-solana"
+    },
+    {
+      "id": "micron-technology-ondo-tokenized-stock",
+      "symbol": "MUON",
+      "name": "Micron Technology (Ondo Tokenized Stock)",
+      "price_usd": 665.58,
+      "market_cap_usd": 22174527.0,
+      "volume_24h_usd": 1498776,
+      "change_24h_pct": -8.19504,
+      "source": "https://api.coingecko.com/api/v3/coins/micron-technology-ondo-tokenized-stock"
+    },
+    {
+      "id": "stonk-3",
+      "symbol": "STONK",
+      "name": "STONK",
+      "price_usd": 0.0485836,
+      "market_cap_usd": 36886686.0,
+      "volume_24h_usd": 3217681,
+      "change_24h_pct": -8.12262,
+      "source": "https://api.coingecko.com/api/v3/coins/stonk-3"
+    },
+    {
+      "id": "anthropic-ondo-tokenized-stock",
+      "symbol": "ANTON",
+      "name": "Anthropic (Ondo Tokenized Stock)",
+      "price_usd": 116.94,
+      "market_cap_usd": 14745583.0,
+      "volume_24h_usd": 1406015,
+      "change_24h_pct": -7.99683,
+      "source": "https://api.coingecko.com/api/v3/coins/anthropic-ondo-tokenized-stock"
+    },
+    {
+      "id": "anthropic-xstock",
+      "symbol": "ANTX",
+      "name": "Anthropic xStock",
+      "price_usd": 116.83,
+      "market_cap_usd": 26075384.0,
+      "volume_24h_usd": 4431056,
+      "change_24h_pct": -7.91198,
+      "source": "https://api.coingecko.com/api/v3/coins/anthropic-xstock"
+    }
+  ],
+  "attribution": "Data from CoinGecko API (/coins/markets, category=solana-ecosystem)"
+}
